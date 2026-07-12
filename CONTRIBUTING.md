@@ -25,7 +25,7 @@ Kaia is an independent open-source project created by [Andrea D'Ambrosio](https:
 ## Code of Conduct
 
 This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md).  
-By participating you agree to uphold it. Please report unacceptable behaviour to **andrebuilds.dev@gmail.com**.
+By participating you agree to uphold it. Please report unacceptable behaviour to **info@andreadambrosio.io**.
 
 ---
 

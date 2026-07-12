@@ -25,7 +25,7 @@ If you discover a security issue in Kaia, please report it privately:
 
 ### Option 2 — Email
 
-Send your report to **andrebuilds.dev@gmail.com** with the subject line:
+Send your report to **info@andreadambrosio.io** with the subject line:
 
 ```
 [SECURITY] Kaia — <brief description>

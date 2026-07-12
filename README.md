@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="public/images/kaia-logo.png" alt="Kaia Logo" width="320" />
-
 # Kaia — AI-Powered Sales Assistant
 
 **Embed a fully autonomous AI chatbot into any website in minutes.**  
@@ -15,7 +13,7 @@ Handle leads, answer questions, book appointments and close deals — 24/7, with
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Contributors](https://img.shields.io/github/contributors/andrebuilds/kaia)](https://github.com/andrebuilds/kaia/graphs/contributors)
 
-[Demo](#demo) · [Quick Start](#quick-start) · [Features](#features) · [Architecture](#architecture) · [Contributing](CONTRIBUTING.md) · [Roadmap](#roadmap)
+[Quick Start](#quick-start) · [Features](#features) · [Architecture](#architecture) · [Contributing](CONTRIBUTING.md) · [Roadmap](#roadmap)
 
 </div>
 
@@ -26,16 +24,6 @@ Handle leads, answer questions, book appointments and close deals — 24/7, with
 Kaia is an **open-source AI SaaS platform** that lets businesses deploy a customisable AI chatbot on any website with a single code snippet. Unlike black-box chatbot services, Kaia gives you complete control over the model, the training data (your helpdesk), the branding, and the business logic.
 
 Built by **[Andrea D'Ambrosio](https://github.com/andrebuilds)** — designed to be simple to self-host, easy to extend, and production-ready from day one.
-
----
-
-## Demo
-
-> **Live demo** → _coming soon (self-host your own in < 10 minutes — see below)_
-
-| Dashboard                                   | Chatbot                                   | Email Marketing                         |
-| ------------------------------------------- | ----------------------------------------- | --------------------------------------- |
-| ![dashboard](public/images/iphone-kaia.png) | ![chatbot](public/images/iphone-kaia.png) | ![email](public/images/iphone-kaia.png) |
 
 ---
 

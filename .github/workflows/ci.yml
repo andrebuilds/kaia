@@ -100,6 +100,8 @@ jobs:
   prisma:
     name: Prisma Schema
     runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: "postgresql://kaia:password@localhost:5432/kaia"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
