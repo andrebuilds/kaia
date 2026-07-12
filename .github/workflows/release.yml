@@ -27,7 +27,7 @@ jobs:
         continue-on-error: true
 
       - name: Create Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           name: "Kaia ${{ github.ref_name }}"
           body: ${{ steps.changelog.outputs.content }}
