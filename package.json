@@ -71,7 +71,7 @@
     "@radix-ui/react-toggle-group": "^1.0.4",
     "@radix-ui/react-tooltip": "^1.0.7",
     "@stripe/react-stripe-js": "^2.7.1",
-    "@stripe/stripe-js": "^3.4.1",
+    "@stripe/stripe-js": "^9.9.0",
     "@types/nodemailer": "^6.4.15",
     "@uploadcare/blocks": "^0.40.0",
     "axios": "^1.7.2",
